@@ -21,7 +21,7 @@ Aşağıda hangi haftanın ne durumda olduğunu ve eksiklerimi net şekilde list
 | 2 | Quantizasyon ve Histogram | Dönem başında yüklenenler (`week2`). 6. görev (0.75p+20 karşılaştırması) eksik |
 | 3 | Uzamsal filtreler | Dönem başında yüklendi (`week3`) |
 | 4 | Kenar tespit filtreleri | Dönem başında yüklendi (`week4`) |
-| 5 | Renk uzayları | Kısmen yüklendi (`week5`). 4. ve 5. görevler henüz eklenmedi |
+| 5 | Renk uzayları | Dönem başında yüklendi (`week5`)|
 | 6 | Hough dönüşümü | **29-30 Kasım'da eklendi** (`week6/task1 ... task5`) |
 | 7 | FFT | **29-30 Kasım'da eklendi** (`week7/task1 ... task10`) |
 | 8 | (ödev yok) | - |
